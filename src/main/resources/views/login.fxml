@@ -4,7 +4,7 @@
 <?import javafx.scene.layout.*?>
 
 <VBox xmlns:fx="http://javafx.com/fxml"
-      fx:controller="com.salimocarvalho.controllers.LoginController"
+      fx:controller="org.bootcamp.controllers.homeController"
       alignment="CENTER"
       spacing="15"
       style="-fx-padding: 40; -fx-background-color: #f0f0f0;">
