@@ -7,17 +7,25 @@ public class Users {
     private String email;
     private String password;
     Profile profile;
+    private int Id;
 
     public String getNome() {
         return nome;
     }
 
-    public Users(String nome, String email, String password, Profile profile) {
+    public Users(int id, String nome, String email, String password, Profile profile) {
+        this.Id=id;
         this.nome = nome;
         this.email = email;
         this.password = password;
         this.profile = profile;
     }
+
+    public int getId() {
+        return Id;
+    }
+
+    public void setId(int id) {this.Id = id; }
 
     public void setNome(String nome) {
         this.nome = nome;
@@ -34,8 +42,6 @@ public class Users {
     public String getPassword() {
         return password;
     }
-
-
 
     public void setPassword(String password) {
         this.password = password;
@@ -58,4 +64,6 @@ public class Users {
                 ", profile=" + profile +
                 '}';
     }
+
+
 }

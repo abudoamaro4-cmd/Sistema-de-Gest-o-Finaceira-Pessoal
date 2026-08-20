@@ -12,7 +12,10 @@ public class DashboardController {
     @FXML private Label totalTransactionsLabel;
     @FXML private ListView<?> transactionList;
 
+    private void initialize() {
 
+
+    }
 
 
 

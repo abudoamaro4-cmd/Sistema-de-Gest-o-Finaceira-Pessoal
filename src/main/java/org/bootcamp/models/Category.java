@@ -3,13 +3,24 @@ package org.bootcamp.models;
 import org.bootcamp.enums.Type;
 
 public class Category {
+    private int id;
     private String name;
     private Type type;
 
-    public Category(String name, Type type) {
+    public Category(int id, String name, Type type) {
+        this.id = id;
         this.name = name;
         this.type = type;
     }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public int getId() {
+        return id;
+    }
+
 
     public String getName() {
         return name;
@@ -29,9 +40,7 @@ public class Category {
 
     @Override
     public String toString() {
-        return "Category{" +
-                "name='" + name + '\'' +
-                ", type=" + type +
-                '}';
+    return name;
     }
+
 }

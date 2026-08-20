@@ -1,23 +1,32 @@
 package org.bootcamp.models;
 
+import org.bootcamp.enums.Type;
+
 import java.time.LocalDate;
+import java.util.spi.ToolProvider;
 
 public abstract class Transactions {
+    private int id;
+    private Type type;
     private LocalDate data;
-    private String  discritions;
+    private String  descritions;
     private double amount;
     private Category category;
     private Users user;
 
+
     public Transactions() {
     }
 
-    public Transactions(LocalDate data, String discritions, double amount, Category category, Users user) {
+    public Transactions(int id,Type type, LocalDate data, String descritions, double amount, Category category, Users user) {
+        this.id=id;
+        this.type = type;
         this.data = data;
-        this.discritions = discritions;
+        this.descritions = descritions;
         this.amount = amount;
         this.category = category;
         this.user = user;
+
     }
 
     public LocalDate getData() {
@@ -28,12 +37,12 @@ public abstract class Transactions {
         this.data = data;
     }
 
-    public String getDiscritions() {
-        return discritions;
+    public String getDescritions() {
+        return descritions;
     }
 
-    public void setDiscritions(String discritions) {
-        this.discritions = discritions;
+    public void setDescritions(String descritions) {
+        this.descritions = descritions;
     }
 
     public double getAmount() {
@@ -60,5 +69,17 @@ public abstract class Transactions {
         this.user = user;
     }
 
-    public abstract String algumaCoisa();
+
+    public Type getType() {
+        return type;
+    }
+
+
+    public void setId(int id) {
+        this.id=id;
+    }
+
+    public int getId() {
+        return id;
+    }
 }
